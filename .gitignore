@@ -1,0 +1,27 @@
+# Secrets - NEVER commit these
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Vector DB / local data stores
+*.sqlite3
+chroma_db/
+*.faiss
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
